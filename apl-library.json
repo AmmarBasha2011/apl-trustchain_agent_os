@@ -1,20 +1,20 @@
 {
-  "name": "trustchain_agent_os",
-  "package": "trustchain-agent-os",
-  "version": "1.0.0",
-  "title": "مكتبة trustchain_agent_os — مكتبة agent_os للغة APL للغة APL",
-  "description": "مكتبة agent_os للغة APL. كلمات عربية للغة APL تلف حزمة agent_os.",
-  "entry": "trustchain_agent_os_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trustchain-agent-os"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trustchain_agent_os"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trustchain_agent_os"
+ "name": "trustchain_agent_os",
+ "package": "trustchain-agent-os",
+ "version": "1.0.0",
+ "title": "مكتبة trustchain_agent_os للغة APL",
+ "description": "مكتبة agent_os للغة APL. كلمات عربية للغة APL تلف حزمة agent_os.",
+ "entry": "trustchain_agent_os_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trustchain-agent-os"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trustchain_agent_os"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trustchain_agent_os"
 }
